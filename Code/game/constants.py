@@ -1,0 +1,14 @@
+SCREEN_W = 800
+SCREEN_H = 600
+HISTORY_FILE = "game_history.json"
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+DARK_BLUE = (15, 20, 40)
+BLUE = (30, 80, 180)
+LIGHT_BLUE = (100, 180, 255)
+GREEN = (50, 200, 100)
+RED = (200, 50, 50)
+YELLOW = (255, 200, 50)
+GREY = (60, 60, 80)
+DARK_GREY = (30, 30, 45)

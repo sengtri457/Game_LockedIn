@@ -1,0 +1,322 @@
+{
+  "0": [
+    {
+      "question": "What does 'print()' do in Python?",
+      "options": ["A. Saves a file", "B. Displays output", "C. Deletes data", "D. Creates a loop"],
+      "answer": "B"
+    },
+    {
+      "question": "Which symbol is used for comments in Python?",
+      "options": ["A. //", "B. /*", "C. #", "D. --"],
+      "answer": "C"
+    },
+    {
+      "question": "What is the correct file extension for Python files?",
+      "options": ["A. .pt", "B. .pyth", "C. .py", "D. .pn"],
+      "answer": "C"
+    },
+    {
+      "question": "Which of these is NOT a Python data type?",
+      "options": ["A. int", "B. float", "C. char", "D. bool"],
+      "answer": "C"
+    },
+    {
+      "question": "What does the 'input()' function return?",
+      "options": ["A. An integer", "B. A string", "C. A float", "D. A boolean"],
+      "answer": "B"
+    },
+    {
+      "question": "How do you start a multi-line string in Python?",
+      "options": ["A. /*", "B. <!--", "C. '''", "D. {\"\"\""],
+      "answer": "C"
+    }
+  ],
+  "1": [
+    {
+      "question": "What type is the value: x = 3.14",
+      "options": ["A. int", "B. string", "C. bool", "D. float"],
+      "answer": "D"
+    },
+    {
+      "question": "Which stores text in Python?",
+      "options": ["A. int", "B. str", "C. float", "D. list"],
+      "answer": "B"
+    },
+    {
+      "question": "What is the output of: type(True)?",
+      "options": ["A. <class 'int'>", "B. <class 'bool'>", "C. <class 'str'>", "D. <class 'list'>"],
+      "answer": "B"
+    },
+    {
+      "question": "Which function converts a string '5' to an integer?",
+      "options": ["A. str(5)", "B. int('5')", "C. float('5')", "D. bool('5')"],
+      "answer": "B"
+    },
+    {
+      "question": "What is the value of: int(3.9)?",
+      "options": ["A. 3", "B. 4", "C. 3.9", "D. 0"],
+      "answer": "A"
+    },
+    {
+      "question": "Which variable name is INVALID in Python?",
+      "options": ["A. my_var", "B. _count", "C. 2nd_place", "D. data2"],
+      "answer": "C"
+    }
+  ],
+  "2": [
+    {
+      "question": "How many times does 'for i in range(5)' loop?",
+      "options": ["A. 4", "B. 6", "C. 5", "D. 1"],
+      "answer": "C"
+    },
+    {
+      "question": "Which loop runs 'while a condition is True'?",
+      "options": ["A. for loop", "B. if loop", "C. while loop", "D. do loop"],
+      "answer": "C"
+    },
+    {
+      "question": "What does 'break' do inside a loop?",
+      "options": ["A. Restarts the loop", "B. Skips one iteration", "C. Exits the loop entirely", "D. Pauses the loop"],
+      "answer": "C"
+    },
+    {
+      "question": "What does 'range(3)' produce?",
+      "options": ["A. [1, 2, 3]", "B. [0, 1, 2]", "C. [0, 1, 2, 3]", "D. [3]"],
+      "answer": "B"
+    },
+    {
+      "question": "Which loop is best when you know the number of iterations?",
+      "options": ["A. for loop", "B. while loop", "C. do-while loop", "D. if loop"],
+      "answer": "A"
+    },
+    {
+      "question": "What does 'continue' do inside a loop?",
+      "options": ["A. Exits the loop", "B. Skips to the next iteration", "C. Restarts the loop", "D. Ends the program"],
+      "answer": "B"
+    }
+  ],
+  "3": [
+    {
+      "question": "What keyword defines a function in Python?",
+      "options": ["A. func", "B. define", "C. def", "D. function"],
+      "answer": "C"
+    },
+    {
+      "question": "What does 'return' do in a function?",
+      "options": ["A. Prints a value", "B. Deletes the function", "C. Sends back a value", "D. Loops again"],
+      "answer": "C"
+    },
+    {
+      "question": "What is a parameter in a function?",
+      "options": ["A. A global variable", "B. The function name", "C. An input value passed to the function", "D. The return type"],
+      "answer": "C"
+    },
+    {
+      "question": "What does '*args' allow a function to accept?",
+      "options": ["A. No arguments", "B. Keyword-only arguments", "C. Any number of positional arguments", "D. Default values"],
+      "answer": "C"
+    },
+    {
+      "question": "What is the default return value of a function without a return statement?",
+      "options": ["A. 0", "B. None", "C. False", "D. An empty string"],
+      "answer": "B"
+    },
+    {
+      "question": "How do you call (execute) a function named 'greet'?",
+      "options": ["A. execute greet", "B. call greet()", "C. greet()", "D. run greet"],
+      "answer": "C"
+    }
+  ],
+  "4": [
+    {
+      "question": "What is an algorithm?",
+      "options": ["A. A type of bug", "B. A step-by-step solution", "C. A Python keyword", "D. A data type"],
+      "answer": "B"
+    },
+    {
+      "question": "What does 'if x == 5' check?",
+      "options": ["A. Sets x to 5", "B. Adds 5 to x", "C. Checks if x equals 5", "D. Deletes x"],
+      "answer": "C"
+    },
+    {
+      "question": "What does 'elif' stand for in Python?",
+      "options": ["A. else if", "B. end if", "C. element if", "D. elevate if"],
+      "answer": "A"
+    },
+    {
+      "question": "Which operator checks 'not equal to' in Python?",
+      "options": ["A. !=", "B. <>", "C. =!", "D. ne"],
+      "answer": "A"
+    },
+    {
+      "question": "What is the result of: True and False?",
+      "options": ["A. True", "B. False", "C. None", "D. Error"],
+      "answer": "B"
+    },
+    {
+      "question": "What does the 'not' operator do?",
+      "options": ["A. Multiplies by -1", "B. Inverts a boolean value", "C. Removes a value", "D. Checks existence"],
+      "answer": "B"
+    }
+  ],
+  "5": [
+    {
+      "question": "What is the output of: len([1, 2, 3, 4])",
+      "options": ["A. 3", "B. 5", "C. 4", "D. 1"],
+      "answer": "C"
+    },
+    {
+      "question": "Which method adds an item to the END of a list?",
+      "options": ["A. insert()", "B. add()", "C. push()", "D. append()"],
+      "answer": "D"
+    },
+    {
+      "question": "How do you get the FIRST element of a list L?",
+      "options": ["A. L[1]", "B. L[0]", "C. L.first()", "D. L[-1]"],
+      "answer": "B"
+    },
+    {
+      "question": "What does [1, 2, 3][-1] return?",
+      "options": ["A. 1", "B. 2", "C. 3", "D. Error"],
+      "answer": "C"
+    },
+    {
+      "question": "Which method removes and returns the last item from a list?",
+      "options": ["A. remove()", "B. delete()", "C. pop()", "D. shift()"],
+      "answer": "C"
+    },
+    {
+      "question": "What does [1, 2] + [3, 4] produce?",
+      "options": ["A. [4, 6]", "B. [1, 2, 3, 4]", "C. [[1, 2], [3, 4]]", "D. Error"],
+      "answer": "B"
+    }
+  ],
+  "6": [
+    {
+      "question": "How do you access value 'age' in: d = {'age': 20}?",
+      "options": ["A. d.age", "B. d['age']", "C. d->age", "D. d.get_age()"],
+      "answer": "B"
+    },
+    {
+      "question": "What does a Python set guarantee about its elements?",
+      "options": ["A. They are sorted", "B. They are indexed", "C. They are unique", "D. They are immutable"],
+      "answer": "C"
+    },
+    {
+      "question": "Which method returns all keys of a dictionary d?",
+      "options": ["A. d.keys()", "B. d.key()", "C. d.all()", "D. d.items()"],
+      "answer": "A"
+    },
+    {
+      "question": "How do you add a new key-value pair to a dictionary?",
+      "options": ["A. d.add('k', 'v')", "B. d['k'] = 'v'", "C. d.push('k', 'v')", "D. d.insert('k', 'v')"],
+      "answer": "B"
+    },
+    {
+      "question": "What does d.get('x', 0) return if 'x' is not a key in d?",
+      "options": ["A. None", "B. 0", "C. Error", "D. False"],
+      "answer": "B"
+    },
+    {
+      "question": "Which of these creates an empty dictionary?",
+      "options": ["A. {}", "B. []", "C. set()", "D. dict{}"],
+      "answer": "A"
+    }
+  ],
+  "7": [
+    {
+      "question": "What is 'self' in a Python class method?",
+      "options": ["A. A global variable", "B. The class itself", "C. The current instance", "D. A built-in keyword"],
+      "answer": "C"
+    },
+    {
+      "question": "Which OOP concept allows a subclass to reuse parent methods?",
+      "options": ["A. Encapsulation", "B. Polymorphism", "C. Abstraction", "D. Inheritance"],
+      "answer": "D"
+    },
+    {
+      "question": "Which method is automatically called when an object is created?",
+      "options": ["A. __init__", "B. __new__", "C. __start__", "D. __create__"],
+      "answer": "A"
+    },
+    {
+      "question": "What is a class attribute?",
+      "options": ["A. An attribute unique to each instance", "B. A variable shared by all instances of a class", "C. A private variable", "D. A method of the class"],
+      "answer": "B"
+    },
+    {
+      "question": "What does 'class Dog(Animal):' mean?",
+      "options": ["A. Dog contains Animal", "B. Dog inherits from Animal", "C. Dog is inside Animal", "D. Dog replaces Animal"],
+      "answer": "B"
+    },
+    {
+      "question": "Which keyword is used to define a class in Python?",
+      "options": ["A. struct", "B. object", "C. class", "D. def"],
+      "answer": "C"
+    }
+  ],
+  "8": [
+    {
+      "question": "Which block always runs after try/except, even on error?",
+      "options": ["A. else", "B. final", "C. finally", "D. catch"],
+      "answer": "C"
+    },
+    {
+      "question": "What mode opens a file for writing, overwriting existing content?",
+      "options": ["A. 'r'", "B. 'a'", "C. 'x'", "D. 'w'"],
+      "answer": "D"
+    },
+    {
+      "question": "What does the 'with' statement do when opening a file?",
+      "options": ["A. It prevents errors", "B. It auto-closes the file after the block", "C. It encrypts the file", "D. It creates a backup"],
+      "answer": "B"
+    },
+    {
+      "question": "Which mode opens a file for reading only?",
+      "options": ["A. 'w'", "B. 'r'", "C. 'a'", "D. 'x'"],
+      "answer": "B"
+    },
+    {
+      "question": "What does the 'a' (append) mode do?",
+      "options": ["A. Overwrites the file", "B. Adds data to the end of the file", "C. Reads the file", "D. Creates a new file"],
+      "answer": "B"
+    },
+    {
+      "question": "Which exception is raised when a file is not found?",
+      "options": ["A. FileError", "B. FileNotFoundError", "C. IOError", "D. PathError"],
+      "answer": "B"
+    }
+  ],
+  "9": [
+    {
+      "question": "What is the time complexity of binary search?",
+      "options": ["A. O(n)", "B. O(log n)", "C. O(n^2)", "D. O(1)"],
+      "answer": "B"
+    },
+    {
+      "question": "Which data structure uses LIFO (Last-In, First-Out) order?",
+      "options": ["A. Queue", "B. Linked List", "C. Stack", "D. Binary Tree"],
+      "answer": "C"
+    },
+    {
+      "question": "What is the worst-case time complexity of bubble sort?",
+      "options": ["A. O(log n)", "B. O(n)", "C. O(n log n)", "D. O(n^2)"],
+      "answer": "D"
+    },
+    {
+      "question": "Which data structure operates in FIFO (First-In, First-Out) order?",
+      "options": ["A. Stack", "B. Queue", "C. Array", "D. Tree"],
+      "answer": "B"
+    },
+    {
+      "question": "What is O(1) time complexity called?",
+      "options": ["A. Linear time", "B. Logarithmic time", "C. Constant time", "D. Quadratic time"],
+      "answer": "C"
+    },
+    {
+      "question": "Which search algorithm requires the data to be sorted?",
+      "options": ["A. Linear search", "B. Binary search", "C. Hash search", "D. Random search"],
+      "answer": "B"
+    }
+  ]
+}
