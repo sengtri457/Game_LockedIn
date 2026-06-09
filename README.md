@@ -20,12 +20,12 @@ Requires **Pygame** (`pip install pygame` or `pygame-ce`).
 | `N`                 | Move to the next room (after clearing)       |
 | Mouse               | Click buttons and quiz answers               |
 
-* **10 rooms**, each covers a Python topic (basics → OOP → algorithms)
-* **2 questions per room** — get 3 wrong and you're sent back
-* **Timer per quiz** — answer before time runs out
-* **Score 16/20** to unlock the good ending
+- **10 rooms**, each covers a Python topic (basics → OOP → algorithms)
+- **2 questions per room** — get 3 wrong and you're sent back
+- **Timer per quiz** — answer before time runs out
+- **Score 16/20** to unlock the good ending
 
-***
+---
 
 ## Project Architecture (OOP Design)
 
@@ -53,9 +53,9 @@ Code/
 
 #### 1. Encapsulation — Each class owns its data
 
-* **`SoundManager`** — wraps all audio logic. Call `play_sfx("click")` without touching mixer internals.
-* **`HistoryManager`** — handles JSON read/write. Static methods so any scene can log games.
-* **`Player`** — receives its animation frames via constructor `Player(frames)`. No globals.
+- **`SoundManager`** — wraps all audio logic. Call `play_sfx("click")` without touching mixer internals.
+- **`HistoryManager`** — handles JSON read/write. Static methods so any scene can log games.
+- **`Player`** — receives its animation frames via constructor `Player(frames)`. No globals.
 
 #### 2. Inheritance — Shared interface via base class
 

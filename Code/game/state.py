@@ -15,6 +15,11 @@ class GameState:
         self.particles = []
         self.active_questions = []
         self.correct_answer_text = ""
+        self.difficulty = "normal"
+        self.has_key = False
+        self.room_timer = 0
+        self.room_max_time = 60 * 60
+        self.hint_disabled = []
 
     def reset(self):
         self.__init__()

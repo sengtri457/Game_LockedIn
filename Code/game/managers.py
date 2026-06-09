@@ -11,6 +11,7 @@ class SoundManager:
     def __init__(self):
         self.sounds = {}
         self.current_track = None
+        self.muted = False
 
     def load(self):
         sound_files = {
@@ -28,10 +29,14 @@ class SoundManager:
                 print(f"Error loading sound {path}: {e}")
 
     def play_sfx(self, name):
+        if self.muted:
+            return
         if name in self.sounds:
             self.sounds[name].play()
 
     def play_music(self, filename, loops=-1):
+        if self.muted:
+            return
         if self.current_track == filename:
             return
         try:
