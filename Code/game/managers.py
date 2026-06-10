@@ -4,7 +4,7 @@ from datetime import datetime
 
 import pygame
 
-from .constants import HISTORY_FILE
+from .constants import HISTORY_FILE, resource_path
 
 
 class SoundManager:
@@ -15,11 +15,11 @@ class SoundManager:
 
     def load(self):
         sound_files = {
-            "click": "sound/sfx_click.wav",
-            "correct": "sound/sfx_correct.mp3",
-            "wrong": "sound/sfx_wrong.mp3",
-            "interact": "sound/sfx_interact.mp3",
-            "clear": "sound/sfx_clear.mp3",
+            "click": resource_path("sound/sfx_click.wav"),
+            "correct": resource_path("sound/sfx_correct.mp3"),
+            "wrong": resource_path("sound/sfx_wrong.mp3"),
+            "interact": resource_path("sound/sfx_interact.mp3"),
+            "clear": resource_path("sound/sfx_clear.mp3"),
         }
         for name, path in sound_files.items():
             try:
@@ -40,7 +40,7 @@ class SoundManager:
         if self.current_track == filename:
             return
         try:
-            path = f"sound/{filename}"
+            path = resource_path(f"sound/{filename}")
             if os.path.exists(path):
                 pygame.mixer.music.stop()
                 pygame.mixer.music.load(path)

@@ -29,22 +29,22 @@ Requires **Pygame** (`pip install pygame` or `pygame-ce`).
 
 ## Architecture (OOP Design)
 
-| Module | Job |
-|---|---|
-| `main.py` | Entry point — just `Game().run()` |
-| `game/engine.py` | Main loop, loads assets, dispatches to active scene |
-| `game/scenes.py` | 7 scene classes — each is one screen (Title, Game, Quiz, Ending, History, Settings, Pause) |
-| `game/state.py` | Single `GameState` object holding all mutable data (score, room, timer...) |
-| `game/entities.py` | `Player` (movement + animation) and `Particle` (confetti) |
-| `game/data.py` | Quiz questions per room, room names |
-| `game/managers.py` | `SoundManager` (SFX/music) and `HistoryManager` (JSON persistence) |
-| `game/constants.py` | Screen size, color palette |
+| Module              | Job                                                                                        |
+| ------------------- | ------------------------------------------------------------------------------------------ |
+| `main.py`           | Entry point — just `Game().run()`                                                          |
+| `game/engine.py`    | Main loop, loads assets, dispatches to active scene                                        |
+| `game/scenes.py`    | 7 scene classes — each is one screen (Title, Game, Quiz, Ending, History, Settings, Pause) |
+| `game/state.py`     | Single `GameState` object holding all mutable data (score, room, timer...)                 |
+| `game/entities.py`  | `Player` (movement + animation) and `Particle` (confetti)                                  |
+| `game/data.py`      | Quiz questions per room, room names                                                        |
+| `game/managers.py`  | `SoundManager` (SFX/music) and `HistoryManager` (JSON persistence)                         |
+| `game/constants.py` | Screen size, color palette                                                                 |
 
 ### Core Pattern
 
 All scenes inherit from `BaseScene`, which defines 3 methods:
 
-```python
+```Python
 class BaseScene:
     def handle_event(self, event): pass  # Keyboard/mouse input
     def update(self): pass               # Per-frame logic
@@ -53,7 +53,7 @@ class BaseScene:
 
 The game loop calls them polymorphically — no if-chains:
 
-```python
+```Python
 self.scenes[self.state.scene].handle_event(event)
 self.scenes[self.state.scene].update()
 self.scenes[self.state.scene].draw(self.screen)

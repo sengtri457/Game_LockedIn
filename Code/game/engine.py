@@ -2,7 +2,9 @@ import sys
 
 import pygame
 
-from .constants import SCREEN_H, SCREEN_W
+from .constants import SCREEN_H, SCREEN_W, resource_path
+
+
 from .entities import Player
 from .managers import SoundManager
 from .scenes import (EndingScene, GameScene, HistoryScene, PauseScene,
@@ -37,21 +39,21 @@ class Game:
         try:
             self.alex_frames = [
                 pygame.transform.scale(
-                    pygame.image.load("images/Action1-01.png").convert_alpha(), (120, 150)),
+                    pygame.image.load(resource_path("images/Action1-01.png")).convert_alpha(), (120, 150)),
                 pygame.transform.scale(
-                    pygame.image.load("images/Action2-01.png").convert_alpha(), (120, 150)),
+                    pygame.image.load(resource_path("images/Action2-01.png")).convert_alpha(), (120, 150)),
                 pygame.transform.scale(
-                    pygame.image.load("images/Action3-01.png").convert_alpha(), (120, 150)),
+                    pygame.image.load(resource_path("images/Action3-01.png")).convert_alpha(), (120, 150)),
             ]
 
             self.title_bg = pygame.transform.scale(
-                pygame.image.load("images/windows_glowing_red_and_blue.jpg").convert(), (SCREEN_W, SCREEN_H))
+                pygame.image.load(resource_path("images/windows_glowing_red_and_blue.jpg")).convert(), (SCREEN_W, SCREEN_H))
 
             bg_options = [
-                "images/windows_glowing_red_and_blue.jpg",
-                "images/monospace_text_multiple.jpg",
-                "images/school_hallway.jpg",
-                "images/room5.jpg",
+                resource_path("images/windows_glowing_red_and_blue.jpg"),
+                resource_path("images/monospace_text_multiple.jpg"),
+                resource_path("images/school_hallway.jpg"),
+                resource_path("images/room5.jpg"),
             ]
             self.bg_images = [
                 pygame.transform.scale(pygame.image.load(p).convert(), (SCREEN_W, SCREEN_H))
@@ -59,14 +61,14 @@ class Game:
             ]
 
             self.terminal_img = pygame.transform.scale(
-                pygame.image.load("images/a_computer_terminal_screen_glitchy_digital_effect.jpg").convert(), (120, 140))
+                pygame.image.load(resource_path("images/a_computer_terminal_screen_glitchy_digital_effect.jpg")).convert(), (120, 140))
             self.quiz_bg = pygame.transform.scale(
-                pygame.image.load("images/monospace_text_multiple.jpg").convert(), (SCREEN_W, SCREEN_H))
+                pygame.image.load(resource_path("images/monospace_text_multiple.jpg")).convert(), (SCREEN_W, SCREEN_H))
 
             room_filenames = [
-                "images/school_hallway.jpg", "images/room2.jpg", "images/room3.jpg",
-                "images/room4.jpg", "images/room5.jpg", "images/room6.jpg",
-                "images/room7.jpg", "images/room8.jpg", "images/room9.jpg", "images/room10.jpg",
+                resource_path("images/school_hallway.jpg"), resource_path("images/room2.jpg"), resource_path("images/room3.jpg"),
+                resource_path("images/room4.jpg"), resource_path("images/room5.jpg"), resource_path("images/room6.jpg"),
+                resource_path("images/room7.jpg"), resource_path("images/room8.jpg"), resource_path("images/room9.jpg"), resource_path("images/room10.jpg"),
             ]
             self.room_bg_images = [
                 pygame.transform.scale(pygame.image.load(f).convert(), (SCREEN_W, SCREEN_H))

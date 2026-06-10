@@ -1,6 +1,24 @@
+import os
+import sys
+
+
+def resource_path(relative_path):
+    try:
+        base_path = sys._MEIPASS
+    except AttributeError:
+        base_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        internal = os.path.join(base_path, "_internal")
+        if os.path.isdir(internal):
+            top_dir = relative_path.split(os.sep)[0]
+            test_path = os.path.join(internal, top_dir)
+            if os.path.isdir(test_path):
+                base_path = internal
+    return os.path.join(base_path, relative_path)
+
+
 SCREEN_W = 800
 SCREEN_H = 600
-HISTORY_FILE = "game_history.json"
+HISTORY_FILE = resource_path("game_history.json")
 
 BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
